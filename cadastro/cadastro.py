@@ -1,5 +1,5 @@
 #Cadastro dos pacientes
-def cadastrar_paciente():
+"""def cadastrar_paciente():
     print("--------------------")
     print("CADASTRO DO PACIENTE")
     print("--------------------")
@@ -8,4 +8,17 @@ def cadastrar_paciente():
     telefone = int(input("Telefone: "))
     endereco = input("Endereço: ")
     alergia = str(input("Alergias:  "))
-    doenca = str(input("Doenças diagnosticadas: "))
+    doenca = str(input("Doenças diagnosticadas: "))"""
+
+perguntas = [
+    "Nome Completo: ",
+    "Idade: ",
+    "Telefone: ",
+    "Endereço: ",
+    "Alergias: ",
+    "Doenças diagnosticadas: "
+]
+for i in range(len(perguntas)):
+    resposta = input(perguntas[i])
+    resposta.append(resposta)
+  
