@@ -6,6 +6,7 @@ def verificar_vagas(setor):
            
             if leito ["status"] == "disponível":
                 vagas = vagas + 1
+                
     print("\n---CONSULTA DE VAGAS---")
     print("Setor: ", setor)
     print("Vagas disponíveis: ",vagas)
