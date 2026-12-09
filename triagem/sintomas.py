@@ -15,8 +15,13 @@ def registrar_sintomas():
             sintomas["local_dor"] = "Não informado"
             sintomas["intensidade"] = "Não possui dor"
 
+
     sintomas["febre"] = input("Está com febre? (sim/nao): ").lower()
-    
+    if sintomas["febre"] == "sim":
+            sintomas["grau_febre"] == input("Qual a temperatura da febre? (°c): ")
+    else:
+            sintomas["grau_febre"] = "Não possui febre"
+        
     sintomas["falta_ar"] = input("Está sentindo falta de ar? (sim/nao): ").lower()
     
     sintomas["tontura"] = input("Está sentindo tontura? (sim/nao): ").lower()
