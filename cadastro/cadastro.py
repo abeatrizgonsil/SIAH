@@ -1,3 +1,5 @@
+import csv
+
 #Cadastro dos pacientes
 def perguntar(pergunta):
     resposta = input(pergunta)
@@ -9,13 +11,13 @@ def perguntar(pergunta):
 
 
 def cadastrar_paciente():
-    perguntitas = {"nome": "Nome completo: ",
-        "idade": "Idade: ",
-        "telefone": "Telefone: ",
-        "endereco": "Endereço: ",
-        "alergia": "Alergias:  ",
-        "doenca": "Doenças diagnosticadas: "
-        }
+    perguntitas = {[nome:] "Nome completo: ",
+        [idade:] "Idade: ",
+        [telefone:] "Telefone: ",
+        [endereco:] "Endereço: ",
+        [alergia:] "Alergias:  ",
+        [doenca:] "Doenças diagnosticadas: "}
+        
 
     paciente = {}
 
@@ -24,3 +26,11 @@ def cadastrar_paciente():
         paciente[informacao] = resposta
 
     print(paciente)
+
+cadastrar_paciente()
+
+#SALVANDO EM CSV
+"""with open("pacientes.csv", "w", newline="") as arq:
+    dados = csv.writer(arq)
+    for informacao in paciente:
+        informacao.writerow(resposta)"""
