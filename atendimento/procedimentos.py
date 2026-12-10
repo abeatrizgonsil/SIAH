@@ -70,4 +70,16 @@ def registrar_procedimentos(paciente=nome): #importar do dicionário principal
             "3": "Pendente"
             }
 
-    #Observações
+        #Observações
+
+        observacao = input("Observações: ")
+
+        #Registrando no dicionário
+
+        registro = {"procedimento": nome_procedimento,
+        "Situacao": situacoes[situacao],
+        "observacao": observacao}
+
+        procedimentos.append(registro)
+
+        
