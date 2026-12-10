@@ -11,44 +11,38 @@ def perguntar(pergunta):
 
 
 def cadastrar_paciente():
+             
     nome = perguntar("Nome: ")
     idade = int(perguntar("Idade: "))
     endereco = perguntar("Endereço: ")   #Perguntas basicas
     contato = int(perguntar("Contato: "))
-    alergia = str(perguntar("O paciente tem alergia? ")).lower
-    if alergia == "sim" or "s":
+    alergia = str(perguntar("O paciente tem alergia? ")).lower()
+    alergias = []
+    while alergia == "sim" or  alergia == "s":
         alergia = str(perguntar("Digite a alergia: "))
-        paciente["alergia"] = alergia
-        outra = str(perguntar("Tem outra alergia?")).lower
-        while outra == "sim" or "s":
-            alergia = str(perguntar("Digite a alergia: "))
-            paciente["alergia"] = alergia
-            doenca = str(perguntar("Tem doença diagnósticada? "))
-            if doenca == "sim" or "s":
+        alergias.append(alergia)
+        alergia = input("Tem outra alergia? ")
+    paciente["alergias"] = alergias
+
+    doenca = str(perguntar("Tem doença diagnósticada? "))
+    if doenca == "sim" or doenca == "s":
              str(perguntar("Digite a doença diagnósticada: "))
-             paciente["alergia"] = alergia
-            outra_doença = str(perguntar("Tem outra? ")).lower
-            while outra_doença == "sim" or "s":
+             paciente["doenca"] = doenca
+             outra_doença = str(perguntar("Tem outra? ")).lower()
+
+        while outra_doença == "sim" or outra_doença == "s":
                 str(perguntar("Digite a doença: "))
-    
-    
 
-
+                paciente = {
+                            "nome": nome,
+                            "idade": idade,
+                            "endereco": endereco,
+                            "contato": contato,}
     
-    #continuar com os inputs
-paciente = {
-        "nome": nome,
-        "idade": idade,
-        "endereco": endereco,
-        "contato": contato,
-        
-    }
-
     
+    return paciente
+paciente = cadastrar_paciente()
 print(paciente)
-   # return paciente
-
-cadastrar_paciente()
 
 #SALVANDO EM CSV
 """with open("pacientes.csv", "w", newline="") as arq:
