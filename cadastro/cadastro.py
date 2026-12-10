@@ -11,11 +11,16 @@ def perguntar(pergunta):
 
 
 def cadastrar_paciente():
-             
+    paciente = {}
+    
     nome = perguntar("Nome: ")
+    paciente["nome"] = nome
     idade = int(perguntar("Idade: "))
-    endereco = perguntar("Endereço: ")   #Perguntas basicas
+    paciente["idade"] = idade
+    endereco = perguntar("Endereço: ")
+    paciente["endereco"]   = endereco #Perguntas basicas
     contato = int(perguntar("Contato: "))
+    paciente["contato"] = contato
     alergia = str(perguntar("O paciente tem alergia? ")).lower()
     alergias = []
     while alergia == "sim" or  alergia == "s":
@@ -33,11 +38,7 @@ def cadastrar_paciente():
         while outra_doença == "sim" or outra_doença == "s":
                 str(perguntar("Digite a doença: "))
 
-                paciente = {
-                            "nome": nome,
-                            "idade": idade,
-                            "endereco": endereco,
-                            "contato": contato,}
+                
     
     
     return paciente
