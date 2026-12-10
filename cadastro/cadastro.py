@@ -9,34 +9,71 @@ def perguntar(pergunta):
         resposta = input(pergunta)
     return resposta
 
+def validar_resposta(pergunta):
+     resposta = perguntar(pergunta).lower()
+     while resposta not in ["sim", "s", "não", "nao", "n"]:
+          print("Resposta inválida! responda sim ou não.")
+          resposta = perguntar(pergunta).lower()
+     return resposta
+     
+
 
 def cadastrar_paciente():
     paciente = {}
-    
+ #Perguntas basicas
     nome = perguntar("Nome: ")
     paciente["nome"] = nome
+
     idade = int(perguntar("Idade: "))
     paciente["idade"] = idade
+
     endereco = perguntar("Endereço: ")
-    paciente["endereco"]   = endereco #Perguntas basicas
-    contato = int(perguntar("Contato: "))
+    paciente["endereco"]  = endereco 
+    
+    contato = perguntar("Contato: ")
     paciente["contato"] = contato
-    alergia = str(perguntar("O paciente tem alergia? ")).lower()
-    alergias = []
-    while alergia == "sim" or  alergia == "s":
-        alergia = str(perguntar("Digite a alergia: "))
+
+    tem_alergia = validar_resposta("O paciente tem alergia? ").lower()
+    if tem_alergia == "sim" or tem_alergia == "s":
+        alergias = []
+        alergia = perguntar("Digite a alergia: ")
         alergias.append(alergia)
-        alergia = input("Tem outra alergia? ")
-    paciente["alergias"] = alergias
+        while True:
+            outra_alergia = validar_resposta("Tem outra alergia? ").lower()
+            if outra_alergia == "sim" or outra_alergia == "s":
+                alergia = perguntar("Digite a alergia: ")
+                alergias.append(alergia)
 
-    doenca = str(perguntar("Tem doença diagnósticada? "))
-    if doenca == "sim" or doenca == "s":
-             str(perguntar("Digite a doença diagnósticada: "))
-             paciente["doenca"] = doenca
-             outra_doença = str(perguntar("Tem outra? ")).lower()
+            else:
+                 break
+        paciente["alergias"] = alergias
 
-        while outra_doença == "sim" or outra_doença == "s":
-                str(perguntar("Digite a doença: "))
+    else:
+         paciente["alergias"] = ["Não possui/Não descoberta."]
+
+    tem_doenca = validar_resposta("Tem doença diagnósticada? ").lower()
+    if tem_doenca == "sim" or tem_doenca == "s":
+            patologias = []
+            patologia = str(perguntar("Digite a doença diagnósticada: "))
+            patologias.append(patologia)
+
+            while True:
+                outra_patologia = validar_resposta("Tem outra? ").lower()
+                if outra_patologia == "sim" or outra_patologia == "s":
+                     patologia = (perguntar("Digite a doença: "))
+                     patologias.append(patologia)
+                else:
+                     break
+
+            paciente["patologia diagnosticada"] = patologias
+    else:
+         paciente["patologia diagnosticada"] = ["Não possui."]
+    
+
+            
+                 
+
+ 
 
                 
     
