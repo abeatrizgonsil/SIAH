@@ -82,4 +82,29 @@ def registrar_procedimentos(paciente=nome): #importar do dicionário principal
 
         procedimentos.append(registro)
 
-        
+        print("\nProcedimento registrado!")
+
+        #Dicionário final
+
+        dados_procedimentos = {
+            "paciente": nome,
+            "quantidade": len(procedimentos),
+            "procedimentos": procedimentos
+        }
+
+        #Exibindo os registros
+
+        print("\n===== PROCEDIMENTOS REGISTRADOS =====")
+
+        if procedimentos in procedimentos:
+            print("\nProcedimento:", procedimento[procedimento])
+            print("\nSituação:", procedimento["situacao"])
+            print("\n Observação:", procedimento[observacao])
+        else:
+            print("Nenhum procedimento registrado.")
+
+        print("\nTotal", len(procedimentos))
+
+        print("=======================================================")
+
+        return dados_procedimentos
