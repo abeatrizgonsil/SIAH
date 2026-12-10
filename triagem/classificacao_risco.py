@@ -49,5 +49,3 @@ def classificar_risco():
 
     return classificacao
 
-
-
