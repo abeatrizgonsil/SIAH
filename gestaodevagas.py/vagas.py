@@ -5,7 +5,7 @@ setores = {
     "Sala de Reanimação": 5,
     "Sala de Estabilização": 3,
     "UTI de adulto": 4,
-    "UTI Infantil": 2 
+    "UTI Infantil": 2,
 #LARANJA
     "Sala de emergência": 10,
     "Sala de traumas": 8,
@@ -29,8 +29,6 @@ def verificar_vagas(setor):
             print("Vagas restantes:" ,setores [setor])
         else:
             print("Não existe vaga disponível!")
-        else:
-            print("Setor não encontrado!")
 
     print("\n---CONSULTA DE VAGAS---")
     print("Setor: ", setor)

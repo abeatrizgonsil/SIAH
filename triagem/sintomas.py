@@ -4,11 +4,26 @@ def registrar_sintomas():
 
     print("---REGISTRO DE SINTOMAS DO PACIENTE---")
 
-    sintomas = {}
+    #Dicionário dos sintomas:
+
+    sintomas = {
+        "dor": "",
+        "local_dor": "",
+        "intensidade": "",
+        "febre": "",
+        "grau_febre": "",
+        "falta_ar": "",
+        "tontura": "",
+        "nauseas": "",
+        "sangramento": "",
+        "dor_peito": "",
+        "desmaio": "",
+        "tempo": ""
+    }
 
     sintomas["dor"] = input("Está sentindo dor? (sim/nao): ").lower()
 
-    while sintomas["dor"] not in ["sim", "não"]:
+    while sintomas["dor"] not in ["sim", "nao"]:
         print("Resposta inválida!")
         sintomas["dor"] = input("Está sentindo dor? (sim/nao): ").lower()
 
@@ -26,7 +41,7 @@ def registrar_sintomas():
 
     sintomas["febre"] = input("Está com febre? (sim/nao): ").lower()
 
-    while sintomas["febre"] not in ["sim", "não"]:
+    while sintomas["febre"] not in ["sim", "nao"]:
         print("Intensida inválida!")
         sintomas["febre"] = input("Está com febre? (sim/nao): ").lower()
 
@@ -52,7 +67,7 @@ def registrar_sintomas():
 
     print("---SINTOMAS REGISTRADO!---")
 
-    for nome, resposta in sintomas.itens():
+    for nome, resposta in sintomas.items():
         print(nome, ":", resposta)
 
     return sintomas
