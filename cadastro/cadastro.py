@@ -11,24 +11,25 @@ def perguntar(pergunta):
 
 
 def cadastrar_paciente():
-    nome = str(input("Nome: "))
-    idade = int(input("Idade: "))
-    endereco = input("Endereço: ")   #Perguntas basicas
-    contato = int(input("Contato: "))
-    alergia = str(input("O paciente tem alergia? ")).lower
+    nome = perguntar("Nome: ")
+    idade = int(perguntar("Idade: "))
+    endereco = perguntar("Endereço: ")   #Perguntas basicas
+    contato = int(perguntar("Contato: "))
+    alergia = str(perguntar("O paciente tem alergia? ")).lower
     if alergia == "sim" or "s":
-        alergia = str(input("Digite a alergia: "))
-        paciente["alergia"] = "alergia"
-        outra = str(input("Tem outra alergia?")).lower
+        alergia = str(perguntar("Digite a alergia: "))
+        paciente["alergia"] = alergia
+        outra = str(perguntar("Tem outra alergia?")).lower
         while outra == "sim" or "s":
-            alergia = str(input("Digite a alergia: "))
-            paciente["alergia"] = "alergia"
-            doenca = str(input("Tem doença diagnósticada? "))
+            alergia = str(perguntar("Digite a alergia: "))
+            paciente["alergia"] = alergia
+            doenca = str(perguntar("Tem doença diagnósticada? "))
             if doenca == "sim" or "s":
-             str(input("Digite a doença diagnósticada: "))
-            outra_doença = str(input("Tem outra? ")).lower
+             str(perguntar("Digite a doença diagnósticada: "))
+             paciente["alergia"] = alergia
+            outra_doença = str(perguntar("Tem outra? ")).lower
             while outra_doença == "sim" or "s":
-                str(input("Digite a doença: "))
+                str(perguntar("Digite a doença: "))
     
     
 
@@ -37,7 +38,7 @@ def cadastrar_paciente():
     #continuar com os inputs
 paciente = {
         "nome": nome,
-        "idade":idade,
+        "idade": idade,
         "endereco": endereco,
         "contato": contato,
         
@@ -54,3 +55,4 @@ cadastrar_paciente()
     dados = csv.writer(arq)
     for informacao in paciente:
         informacao.writerow(resposta)"""
+
