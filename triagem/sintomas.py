@@ -44,6 +44,9 @@ def registrar_sintomas():
 
     return sintomas
 
+#puxar o dicionario de bia para pegar os dados e colocar os sintomas na ficha com ps dados
+
+
 #colocar no dicionario de bia para collocar os sintomas
 
 #paciente = {"nome": nome,"sintomas":sintomas, "classificacao":classificacao}

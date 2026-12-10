@@ -12,6 +12,7 @@ def classificar_risco():
 
     opcao = input("Classificação: ")
 
+
     while opcao not in ["1", "2", "3", "4", "5"]:
         print("Opção inválida! Tente novamente.")
 
@@ -42,3 +43,6 @@ def classificar_risco():
     print("Encaminhamento:", encaminhamento)
 
     return classificacao
+
+
+
