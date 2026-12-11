@@ -83,8 +83,12 @@ paciente = cadastrar_paciente()
 print(paciente)
 
 #SALVANDO EM CSV
-"""with open("pacientes.csv", "w", newline="") as arq:
+with open("pacientes.csv", "w", newline="") as arq:
     dados = csv.writer(arq)
     for informacao in paciente:
-        informacao.writerow(resposta)"""
+        informacao.writerow(resposta)
 
+
+def puxar_dados_paciente():
+    with open("pacientes.csv", "r", encoding="utf-8") as arq:
+         leitor = csv.DictReader(arq)
