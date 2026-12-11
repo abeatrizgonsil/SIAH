@@ -34,13 +34,12 @@ def encaminhar_paciente(classificacao, sintomas=None):
     # Verificando se a classificação existe
     if cor not in encaminhamentos:
         print("Classificação não reconhecida!")
-
         return None
 
     # Obtendo informações do encaminhamento
     dados = encaminhamentos[cor]
 
-    encaminhamento = {
+    resultado = {
         "classificacao": cor,
         "setor": dados["setor"],
         "orientacao": dados["orientacao"],
@@ -48,10 +47,10 @@ def encaminhar_paciente(classificacao, sintomas=None):
     }
 
     # Exibindo informações
-    print("Classificação:", encaminhamento["classificacao"])
-    print("Setor de destino:", encaminhamento["setor"])
-    print("Orientação:", encaminhamento["orientacao"])
+    print("\n===== ENCAMINHAMENTO =====")
+    print("Classificacao:", resultado["classificacao"])
+    print("Setor sugerido:", resultado["setor"])
+    print("Orientacao:", resultado["orientacao"])
+    print("A equipe responsavel deve confirmar o encaminhamento.")
 
-    print("======================================")
-
-    return encaminhamento
+    return resultado

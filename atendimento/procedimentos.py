@@ -1,5 +1,3 @@
-#Lista de procedimentos disponíveis para registro
-
 procedimentos_disponiveis = {
     "1": "Curativo",
     "2": "Administração de medicação",
@@ -10,24 +8,17 @@ procedimentos_disponiveis = {
     "7": "Outro"
 }
 
-def registrar_procedimentos(paciente=nome): #importar do dicionário principal
+def registrar_procedimentos():
+    #Permite registrar um ou mais procedimentos e devolve texto para o CSV.
 
     print("\n==== REGISTRO DE PROCEDIMENTOS =====")
-    procedimentos = []
-
-    #Identificação do paciente
-    if isinstance(paciente, dict):
-        nome = paciente.get("nome", "Não informado")
-    else:
-        nome = "Não informado"
-    print("Paciente: ", nome)
+    registros = []
 
     while True:
+        print("\nProcedimentos disponiveis:")
 
-        print("\n--- PROCEDIMENTOS DISPONÍVEIS ---")
-
-        for codigo, nome_procedimentos in procedimentos_disponiveis.items():
-            print(codigo, "-", nome_procedimentos)
+        for codigo, nome in procedimentos_disponiveis.items():
+            print(codigo, "-", nome)
 
         print("0 - Finalizar rigistro")
 
@@ -37,17 +28,17 @@ def registrar_procedimentos(paciente=nome): #importar do dicionário principal
             break
 
         if opcao not in procedimentos_disponiveis:
-            print("Opção inválida! Tente novamente.")
+            print("Opção inválida.")
             continue
 
         #Identificação do procedimento
 
-        nome_procedimento = procedimentos_disponiveis[opcao]
+        nome = procedimentos_disponiveis[opcao]
 
         if opcao == "7":
-            nome_procedimento = input("Informe o procedimento: ").strip()
+            nome = input("Informe o procedimento: ").strip()
 
-            if nome_procedimento == "":
+            if nome == "":
                 print("O nome do procedimento é obrigatório!")
                 continue
 
@@ -58,11 +49,11 @@ def registrar_procedimentos(paciente=nome): #importar do dicionário principal
         print("2 - Realizado")
         print("3 - Pendente")
 
-        situacao = input("Escolha: ").strip()
+        situacao_opcao = input("Situação: ").strip()
 
-        while situacao not in ["1", "2", "3"]:
+        while situacao_opcao not in ["1", "2", "3"]:
             print("Opção inválida!")
-            situacao = input("Escolha: ").strip()
+            situacao_opcao = input("Situação: ").strip()
 
         situacoes = {
             "1": "Solicitado",
@@ -74,37 +65,14 @@ def registrar_procedimentos(paciente=nome): #importar do dicionário principal
 
         observacao = input("Observações: ")
 
-        #Registrando no dicionário
-
-        registro = {"procedimento": nome_procedimento,
-        "Situacao": situacoes[situacao],
-        "observacao": observacao}
-
-        procedimentos.append(registro)
+        registros.append(nome + " [" + situacoes[situacao_opcao] + "] -" + observacao)
 
         print("\nProcedimento registrado!")
 
-        #Dicionário final
+        if len(registros) == 0:
+            print("Nenhum procedimento foi registrado.")
+            return ""
 
-        dados_procedimentos = {
-            "paciente": nome,
-            "quantidade": len(procedimentos),
-            "procedimentos": procedimentos
-        }
-
-        #Exibindo os registros
-
-        print("\n===== PROCEDIMENTOS REGISTRADOS =====")
-
-        if procedimentos in procedimentos:
-            print("\nProcedimento:", procedimento[procedimento])
-            print("\nSituação:", procedimento["situacao"])
-            print("\n Observação:", procedimento[observacao])
-        else:
-            print("Nenhum procedimento registrado.")
-
-        print("\nTotal", len(procedimentos))
-
-        print("=======================================================")
-
-        return dados_procedimentos
+        print("\nProcedimentos registrados:")
+        for registro in registros:
+            print("-", registro)
