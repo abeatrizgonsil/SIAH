@@ -1,22 +1,6 @@
 import csv
 import os
-
-#Cadastro dos pacientes
-def perguntar(pergunta):
-    resposta = input(pergunta)
-
-    while resposta.strip() == "":
-        print("Essa informação é obrigatória!")
-        resposta = input(pergunta)
-    return resposta
-
-def validar_resposta(pergunta):
-     resposta = perguntar(pergunta).lower()
-     while resposta not in ["sim", "s", "não", "nao", "n"]:
-          print("Resposta inválida! responda sim ou não.")
-          resposta = perguntar(pergunta).lower()
-     return resposta
-
+from lib import perguntar, validar_resposta
 
 def cadastrar_paciente():
     paciente = {}
