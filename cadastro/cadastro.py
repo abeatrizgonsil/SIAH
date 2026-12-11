@@ -1,4 +1,5 @@
 import csv
+import os
 
 #Cadastro dos pacientes
 def perguntar(pergunta):
@@ -15,7 +16,6 @@ def validar_resposta(pergunta):
           print("Resposta inválida! responda sim ou não.")
           resposta = perguntar(pergunta).lower()
      return resposta
-     
 
 
 def cadastrar_paciente():
@@ -69,26 +69,21 @@ def cadastrar_paciente():
     else:
          paciente["patologia diagnosticada"] = ["Não possui."]
     
-
-            
-                 
-
- 
-
-                
-    
-    
     return paciente
-paciente = cadastrar_paciente()
-print(paciente)
 
-#SALVANDO EM CSV
-with open("pacientes.csv", "w", newline="") as arq:
-    dados = csv.writer(arq)
-    for informacao in paciente:
-        informacao.writerow(resposta)
+
+#CSV
+"""campos = ["nome", "idade", "endereco", "contato", "alergias", "patologia diagnosticada"]
+with open("dados/pacientes.csv", "a", newline="") as arq:
+    escritor = csv.DictWriter(arq, fieldnames=campos)
+    if arq.tell() == 0:
+        escritor.writeheader()
+   
+    escritor.writerow(paciente)"""
 
 
 def puxar_dados_paciente():
-    with open("pacientes.csv", "r", encoding="utf-8") as arq:
-         leitor = csv.DictReader(arq)
+    with open("dados/pacientes.csv", "r", encoding="utf-8") as arq:
+         dados = csv.DictReader(arq)
+         for paciente in dados:
+              print(paciente)
