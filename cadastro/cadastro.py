@@ -71,19 +71,24 @@ def cadastrar_paciente():
     
     return paciente
 
-
 #CSV
-"""campos = ["nome", "idade", "endereco", "contato", "alergias", "patologia diagnosticada"]
-with open("dados/pacientes.csv", "a", newline="") as arq:
-    escritor = csv.DictWriter(arq, fieldnames=campos)
-    if arq.tell() == 0:
-        escritor.writeheader()
-   
-    escritor.writerow(paciente)"""
-
-
 def puxar_dados_paciente():
-    with open("dados/pacientes.csv", "r", encoding="utf-8") as arq:
-         dados = csv.DictReader(arq)
-         for paciente in dados:
-              print(paciente)
+    print("\nLISTA DE PACIENTES")
+    with open("dados/pacientes.csv", "r", encoding="utf-8-sig") as arq:
+        dados = csv.DictReader(arq) 
+        numero = 1
+
+        for paciente in dados:
+
+                 
+            print("\n---------------------------------------------")
+            print("nome:", paciente.get("nome", "Não informado"))
+            print("idade:", paciente.get("idade", "Não informado"))
+            print("endereço:", paciente.get("endereco", "Não informado"))
+            print("contato:", paciente.get("contato", "Não informado"))
+            print("alergias:", paciente.get("alergias", "Não informado"))
+            print("patologias:", paciente.get("patologia diagnosticada", "Não informado"))
+            numero += 1
+            print("\n---------------------------------------------")
+
+    input("\nPressione ENTER para voltar ao menu....")

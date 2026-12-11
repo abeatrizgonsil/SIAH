@@ -1,2 +1,52 @@
-nome,idade,endereco,contato,alergias,patologia diagnosticada
-Joana Gama,39,Rua solimões,9869473928,['Não possui/Não descoberta.'],['diabete']
+﻿nome,idade,endereco,contato,alergias,patologia diagnosticada
+João Pedro Alves,25,"Rua das Flores, 120",84990000001,Não,Rinite alérgica
+Maria Eduarda Lima,34,"Rua São José, 45",84990000002,Dipirona,Hipertensão
+Carlos Henrique Souza,52,"Avenida Central, 230",84990000003,Não,Diabetes tipo 2
+Ana Clara Martins,19,"Rua da Paz, 87",84990000004,Não,Asma
+Pedro Lucas Ferreira,67,"Rua Bela Vista, 15",84990000005,Penicilina,Hipertensão
+Beatriz Oliveira Costa,28,"Rua Nova, 310",84990000006,Camarão,Gastrite
+Gabriel Santos Rocha,41,"Avenida Brasil, 90",84990000007,Não,Diabetes tipo 2
+Júlia Vitória Mendes,15,"Rua do Sol, 62",84990000008,Poeira,Rinite
+Marcos Vinícius Ribeiro,73,"Rua Esperança, 18",84990000009,Dipirona,Artrose
+Laura Beatriz Gomes,32,"Rua São Miguel, 145",84990000010,Não,Enxaqueca
+Felipe Augusto Nunes,46,"Rua das Acácias, 200",84990000011,Amoxicilina,Sinusite
+Camila Rodrigues Silva,23,"Rua do Campo, 55",84990000012,Não,Anemia
+Rafael Almeida Pinto,58,"Avenida Nordeste, 410",84990000013,Não,Hipertensão
+Isabela Fernandes Melo,12,"Rua da Serra, 33",84990000014,Leite,Asma
+Lucas Gabriel Barros,37,"Rua das Palmeiras, 76",84990000015,Não,Gastrite
+Mariana Lopes Araújo,64,"Rua Santa Luzia, 102",84990000016,Dipirona,Diabetes tipo 2
+Bruno César Teixeira,29,"Rua Projetada, 14",84990000017,Não,Dermatite
+Sofia Maria Cardoso,21,"Avenida Independência, 88",84990000018,Amendoim,Rinite
+André Luiz Batista,49,"Rua São Francisco, 270",84990000019,Não,Colesterol alto
+Gabriela Souza Freitas,56,"Rua do Cruzeiro, 39",84990000020,Penicilina,Hipotireoidismo
+Daniel Costa Moreira,17,"Rua da Matriz, 60",84990000021,Não,Asma
+Letícia Almeida Torres,39,"Rua das Pedras, 125",84990000022,Camarão,Enxaqueca
+Matheus Oliveira Dias,62,"Avenida Principal, 300",84990000023,Não,Hipertensão
+Nicole Santos Vieira,26,"Rua do Açude, 72",84990000024,Látex,Dermatite
+Eduardo Martins Lopes,44,"Rua São Pedro, 190",84990000025,Não,Diabetes tipo 2
+Alice Ferreira Castro,8,"Rua das Mangueiras, 21",84990000026,Leite,Asma
+Thiago Ribeiro Melo,35,"Avenida da Paz, 155",84990000027,Dipirona,Gastrite
+Helena Costa Barros,70,"Rua da Lagoa, 48",84990000028,Não,Artrose
+Vinícius Gomes Silva,31,"Rua do Comércio, 99",84990000029,Poeira,Rinite
+Manuela Rocha Alves,14,"Rua São Bento, 63",84990000030,Não,Anemia
+Gustavo Henrique Lima,54,"Avenida João Pessoa, 220",84990000031,Penicilina,Hipertensão
+Cecília Martins Souza,42,"Rua das Oliveiras, 17",84990000032,Não,Hipotireoidismo
+Enzo Gabriel Costa,5,"Rua do Horizonte, 30",84990000033,Ovo,Asma
+Amanda Vitória Nunes,27,"Rua Santa Maria, 110",84990000034,Não,Enxaqueca
+Rodrigo Alves Pereira,60,"Rua da Estação, 85",84990000035,Dipirona,Diabetes tipo 2
+Luana Beatriz Melo,33,"Avenida das Nações, 175",84990000036,Camarão,Gastrite
+Samuel Fernandes Rocha,48,"Rua do Riacho, 42",84990000037,Não,Colesterol alto
+Yasmin Oliveira Santos,18,"Rua das Flores, 205",84990000038,Poeira,Rinite
+Antônio Carlos Mendes,76,"Rua São Vicente, 11",84990000039,Penicilina,Hipertensão
+Rebeca Lima Cardoso,24,"Rua do Norte, 150",84990000040,Não,Anemia
+Miguel Augusto Barros,50,"Avenida Central, 320",84990000041,Não,Diabetes tipo 2
+Ester Rodrigues Alves,9,"Rua da Alegria, 28",84990000042,Leite,Dermatite
+Leonardo Souza Pinto,38,"Rua do Mercado, 95",84990000043,Dipirona,Gastrite
+Valentina Gomes Araújo,16,"Rua da Vitória, 67",84990000044,Não,Asma
+José Henrique Ferreira,69,"Avenida São Paulo, 400",84990000045,Não,Artrose
+Clara Vitória Martins,30,"Rua das Orquídeas, 54",84990000046,Amendoim,Enxaqueca
+Davi Lucas Ribeiro,11,"Rua do Cajueiro, 19",84990000047,Não,Rinite
+Patrícia Almeida Costa,57,"Rua Boa Esperança, 140",84990000048,Penicilina,Hipertensão
+Henrique Santos Lima,43,"Avenida do Trabalho, 260",84990000049,Não,Colesterol alto
+Melissa Fernandes Souza,22,"Rua das Rosas, 73",84990000050,Látex,Dermatite
+João Pedro Alves,25,"Rua das Flores, 120",84990000001,Não,Rinite alérgica
