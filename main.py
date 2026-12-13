@@ -18,7 +18,7 @@ def procurar_outro_setor(setor_atual):
 
     for setor in setores:
         if setor != setor_atual and setores[setor] > 0:
-            return sintomas
+            return setor
     return None
 
 def puxar_dados_atendimento():
@@ -70,7 +70,7 @@ while True:
     if opcao == "1":
         paciente = cadastrar_paciente()
 
-        with open("dados/pacientes.csv", "a", newline="", encoding="utf-8") as arq:
+        with open("pacientes.csv", "a", newline="", encoding="utf-8") as arq:
             escritor = csv.DictWriter(arq, fieldnames=campos)
 
             if arq.tell() == 0:
@@ -106,10 +106,10 @@ while True:
                 situacao = "Paciente transferido por falta de vaga."
                 local_final = outro_setor
 
-                observacao = (observacao + " Transferência realizada por falta de vaga.")
+                observacao += " Transferência realizada por falta de vaga."
             else:
 
-                status = "Transferido"
+                status = "Sem vaga"
                 situacao = "Não há vaga disponível."
                 local_final = "Sem vaga disponível"
 
@@ -137,7 +137,7 @@ while True:
 
             #Salva no csv de atendimentos
 
-            with open("dados/atendimento.csv", "a", newline="", encoding="utf-8") as arq:
+            with open("atendimento.csv", "a", newline="", encoding="utf-8") as arq:
 
                 escritor = csv.DictWriter(arq, fieldnames=campos_atendimento)
 

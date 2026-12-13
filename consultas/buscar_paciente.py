@@ -7,7 +7,7 @@ def excluir_paciente():
 
     pacientes = []
 
-    with open("dados/pacientes.csv", "r", encoding="utf-8") as arq:
+    with open("pacientes.csv", "r", encoding="utf-8") as arq:
         dados = csv.DictReader(arq)
 
         for paciente in dados:
@@ -50,7 +50,7 @@ def excluir_paciente():
 
         pacientes.remove(ficha)
 
-        with open("dados/pacientes.csv", "w", newline="", encoding="utf-8") as arq:
+        with open("pacientes.csv", "w", newline="", encoding="utf-8") as arq:
             campos = ["nome", "idade", "endereco", "contato",
                       "alergias", "patologia diagnosticada"]
 
