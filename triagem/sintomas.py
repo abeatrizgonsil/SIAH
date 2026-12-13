@@ -1,5 +1,6 @@
-#Sintomas do paciente:
+from lib import perguntar,validar_resposta 
 
+#Sintomas do paciente:
 def registrar_sintomas():
 
     print("---REGISTRO DE SINTOMAS DO PACIENTE---")
@@ -21,49 +22,40 @@ def registrar_sintomas():
         "tempo": ""
     }
 
-    sintomas["dor"] = input("Está sentindo dor? (sim/nao): ").lower()
+    sintomas["dor"] = validar_resposta("Está sentindo dor? (sim/nao): ")
 
-    while sintomas["dor"] not in ["sim", "nao"]:
-        print("Resposta inválida!")
-        sintomas["dor"] = input("Está sentindo dor? (sim/nao): ").lower()
-
-    if sintomas["dor"] == "sim":
-        sintomas["local_dor"] = input("Onde está sentindo dor? ")
-        sintomas["intensidade"] = input("Intensidade da dor (leve, moderada ou intensa): ").lower()
+    if sintomas["dor"] in ["sim", "s"]:
+        sintomas["local_dor"] = perguntar("Onde está sentindo dor? ")
+        sintomas["intensidade"] = perguntar("Intensidade da dor (leve, moderada ou intensa): ").lower()
 
         while sintomas["intensidade"] not in ["leve", "moderada", "intensa"]:
             print("Intensida inválida!")
-            sintomas["intensidade"] = input("Intensidade da dor (leve, moderada ou intensa): ").lower()
+            sintomas["intensidade"] = perguntar("Intensidade da dor (leve, moderada ou intensa): ").lower()
 
     else:
         sintomas["local_dor"] = "Não informado"
         sintomas["intensidade"] = "Não possui dor"
 
-    sintomas["febre"] = input("Está com febre? (sim/nao): ").lower()
+    sintomas["febre"] = validar_resposta("Está com febre? (sim/nao): ")
 
-    while sintomas["febre"] not in ["sim", "nao"]:
-        print("Intensida inválida!")
-        sintomas["febre"] = input("Está com febre? (sim/nao): ").lower()
-
-    if sintomas["febre"] == "sim":
+    if sintomas["febre"] in ["sim", "s"]:
         sintomas["grau_febre"] = float(input("Qual a temperatura da febre? (°c): "))
     else:
         sintomas["grau_febre"] = "Não possui febre"
         
-    sintomas["falta_ar"] = input("Está sentindo falta de ar? (sim/nao): ").lower()
+    sintomas["falta_ar"] = validar_resposta("Está sentindo falta de ar? (sim/nao): ")
     
-    sintomas["tontura"] = input("Está sentindo tontura? (sim/nao): ").lower()
+    sintomas["tontura"] = validar_resposta("Está sentindo tontura? (sim/nao): ")
     
-    sintomas["nauseas"] = input("Está sentindo náuseas ou vomitando? (sim/nao): ").lower()
+    sintomas["nauseas"] = validar_resposta("Está sentindo náuseas ou vomitando? (sim/nao): ")
     
-    sintomas["sangramento"] = input("Está apresentando sangramento? (sim/nao): ").lower()
+    sintomas["sangramento"] = validar_resposta("Está apresentando sangramento? (sim/nao): ")
     
-    sintomas["dor_peito"] = input("Está sentindo dor no peito? (sim/nao): ").lower()
+    sintomas["dor_peito"] = validar_resposta("Está sentindo dor no peito? (sim/nao): ")
     
-    sintomas["desmaio"] = input("Teve algum desmaio? (sim/nao): ").lower()
+    sintomas["desmaio"] = validar_resposta("Teve algum desmaio? (sim/nao): ")
     
-    sintomas["tempo"] = input("Há quanto tempo está sentindo esses sintomas? ")
-
+    sintomas["tempo"] = perguntar("Há quanto tempo está sentindo esses sintomas? ").lower()
 
     print("---SINTOMAS REGISTRADO!---")
 

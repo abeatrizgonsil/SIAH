@@ -5,7 +5,7 @@ from consultas.buscar_paciente import excluir_paciente
 
 from triagem.sintomas import registrar_sintomas
 from triagem.classificacao_risco import classificar_risco
-from.atendimento.encaminhamento import definir_encaminhamento
+from atendimento.encaminhamento import definir_encaminhamento
 from gestao.vagas import setores, consultar_vagas
 
 
