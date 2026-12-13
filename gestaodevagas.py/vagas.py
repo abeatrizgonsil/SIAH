@@ -2,21 +2,15 @@
 
 setores = {
 #VERMELHO
-    "Sala de Reanimacao": 5,
-    "Sala de Estabilizacao": 3,
-    "UTI": 6,
+    "UTI": 12,
 #LARANJA
-    "Sala de emergencia": 10,
-    "Sala de traumas": 8,
-    "Sala de procedimentos": 8,
+    "sala-de-emergencia": 12,
 #AMARELO
-    "Sala de observacao": 8,
-    "Internacao": 5,
+    "internacao": 15,
 #VERDE
-    "Consultório": 3,
-    "Sala para curativos": 1,
+    "consultorio": 14,
 #PRETO
-    "Setor de emergências especificas": 1
+    "setor-de-emergencias-especificas": 7
 }
 
 # Guarda a quantidade inicial de vagas

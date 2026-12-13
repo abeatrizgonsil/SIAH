@@ -11,9 +11,10 @@ campos = ["nome", "idade", "endereco", "contato",
 while True:
     print("\n===== SISTEMA SIAH =====")
     print("1 - Cadastrar paciente")
-    print("2 - Consultar pacientes")
-    print("3 - Excluir ficha duplicada")
-    print("4 - Sair")
+    print("2 - Consultar dados dos pacientes")
+    print("3 - Consultar fichas dos pacientes")
+    print("4 - Excluir ficha duplicada")
+    print("5 - Sair")
 
     opcao = input("Escolha uma opção: ")
 
@@ -34,9 +35,12 @@ while True:
         puxar_dados_paciente()
 
     elif opcao == "3":
-        excluir_paciente()
+        puxar_dados_paciente()
 
     elif opcao == "4":
+        excluir_paciente()
+
+    elif opcao == "5":
         print("Sistema encerrado!")
         break
 

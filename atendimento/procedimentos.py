@@ -5,7 +5,6 @@ procedimentos_disponiveis = {
     "4": "Sutura",
     "5": "Imobilização",
     "6": "Nebulização",
-    "7": "Outro"
 }
 
 def registrar_procedimentos():
