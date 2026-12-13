@@ -58,7 +58,7 @@ def cadastrar_paciente():
 #CSV
 def puxar_dados_paciente():
     print("\nLISTA DE PACIENTES")
-    with open("dados/pacientes.csv", "r", encoding="utf-8-sig") as arq:
+    with open("SIAH/pacientes.csv", "r", encoding="utf-8-sig") as arq:
         dados = csv.DictReader(arq) 
         numero = 1
 

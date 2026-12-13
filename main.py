@@ -25,7 +25,7 @@ def puxar_dados_atendimento():
 
     try:
         with open(
-            "dados/atendimentos.csv",
+            "SIAH/atendimentos.csv",
             "r",
             newline="",
             encoding="utf-8"
@@ -70,7 +70,7 @@ while True:
     if opcao == "1":
         paciente = cadastrar_paciente()
 
-        with open("pacientes.csv", "a", newline="", encoding="utf-8") as arq:
+        with open("SIAH/pacientes.csv", "a", newline="", encoding="utf-8") as arq:
             escritor = csv.DictWriter(arq, fieldnames=campos)
 
             if arq.tell() == 0:
@@ -113,40 +113,40 @@ while True:
                 situacao = "Não há vaga disponível."
                 local_final = "Sem vaga disponível"
 
-            print("\n----- RESULTADO DO ATENDIMENTO -----")
-            print("Nome: ", paciente["nome"])
-            print("Idade: ", paciente["idade"])
-            print("Cor: ", classificacao["cor"])
-            print("Procedimento: ", procedimento)
-            print("Local: ", local_final)
-            print("Situação: ", situacao)
-            print("Observação: ", observacao)
-            print("Status: ", status)
+        print("\n----- RESULTADO DO ATENDIMENTO -----")
+        print("Nome: ", paciente["nome"])
+        print("Idade: ", paciente["idade"])
+        print("Cor: ", classificacao["cor"])
+        print("Procedimento: ", procedimento)
+        print("Local: ", local_final)
+        print("Situação: ", situacao)
+        print("Observação: ", observacao)
+        print("Status: ", status)
 
-            registro_atendimento = {
-                "nome": paciente["nome"],
-                "Idade": paciente["idade"],
-                "sintomas": sintomas,
-                "cor": classificacao["cor"],
-                "procedimento": procedimento,
-                "local": local_final,
-                "situacao": situacao,
-                "observacao": observacao,
-                "status": status
-            }
+        registro_atendimento = {
+            "nome": paciente["nome"],
+            "idade": paciente["idade"],
+            "sintomas": sintomas,
+            "cor": classificacao["cor"],
+            "procedimento": procedimento,
+            "local": local_final,
+            "situacao": situacao,
+            "observacao": observacao,
+            "status": status
+        }
 
-            #Salva no csv de atendimentos
+        #Salva no csv de atendimentos
 
-            with open("atendimento.csv", "a", newline="", encoding="utf-8") as arq:
+        with open("SIAH/atendimentos.csv", "a", newline="", encoding="utf-8") as arq:
 
-                escritor = csv.DictWriter(arq, fieldnames=campos_atendimento)
+            escritor = csv.DictWriter(arq, fieldnames=campos_atendimento)
 
-                if arq.tell() == 0:
-                    escritor.writeheader()
+            if arq.tell() == 0:
+                escritor.writeheader()
 
-                escritor.writerow(registro_atendimento)
+            escritor.writerow(registro_atendimento)
 
-            print("\nAtendimento registrado com sucesso!")
+        print("\nAtendimento registrado com sucesso!")
 
     elif opcao == "2":
         puxar_dados_paciente()
