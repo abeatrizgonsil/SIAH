@@ -24,28 +24,21 @@ def classificar_risco():
         opcao = input("Classificação: ")
 
     if opcao == "1":
-        classificacao["cor"] = "VERMELHO"
-        classificacao["encaminhamento"] = "Avaliação médica imediata"
+        classificacao["cor"] = "vermelho"
 
     elif opcao == "2":
-        classificacao["cor"] = "LARANJA"
-        classificacao["encaminhamento"] = "Avaliação médica prioritária"
+        classificacao["cor"] = "laranja"
 
     elif opcao == "3":
-        classificacao["cor"] = "AMARELO"
-        classificacao["encaminhamento"] = "Enfermaria ou sala de observação"
+        classificacao["cor"] = "amarelo"
 
     elif opcao == "4":
-        classificacao["cor"] = "VERDE"
-        classificacao["encaminhamento"] = "Consultório médico"
+        classificacao["cor"] = "verde"
 
     else:
-        classificacao["cor"] = "PRETO"
-        classificacao["encaminhamento"]= "Sala de emergência"
+        classificacao["cor"] = "preto"
 
     print("---CLASSIFICAÇÃO REGISTRADA---")
     print("Cor:",classificacao["cor"])
-    print("Encaminhamento:", classificacao["encaminhamento"])
 
     return classificacao
-

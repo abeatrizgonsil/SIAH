@@ -3,9 +3,16 @@ import csv
 from cadastro.cadastro import cadastrar_paciente, puxar_dados_paciente
 from consultas.buscar_paciente import excluir_paciente
 
+from triagem.sintomas import registrar_sintomas
+from triagem.classificacao_risco import classificar_risco
+from.atendimento.encaminhamento import encaminhar_paciente
+from gestao.vagas import consultar_vagas
+
 
 campos = ["nome", "idade", "endereco", "contato",
           "alergias", "patologia diagnosticada"]
+
+campos = ["nome", "idade", "sintomas", "cor", "procedimento", "local", "situacao", "observacao", "status"]
 
 
 while True:
@@ -30,6 +37,10 @@ while True:
             escritor.writerow(paciente)
 
         print("Paciente cadastrado com sucesso!")
+
+        sintomas = registrar_sintomas()
+
+        classificacao = classificar_risco()
 
     elif opcao == "2":
         puxar_dados_paciente()
